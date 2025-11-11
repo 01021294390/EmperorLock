@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0a0a0a"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- شعار النظام -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒"
+        android:textSize="60sp"
+        android:textColor="#ff0000"
+        android:layout_marginBottom="20dp" />
+
+    <!-- عنوان النظام -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="نظام الإمبراطور للأمان"
+        android:textSize="24sp"
+        android:textColor="#ff0000"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <!-- الرسالة الجديدة -->
+    <TextView
+        android:id="@+id/message_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="كسمك علشان تعرف انت بتكلم مين"
+        android:textSize="18sp"
+        android:textColor="#ffff00"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"
+        android:padding="10dp"
+        android:background="#1a1a1a" />
+
+    <!-- حقل إدخال كلمة السر -->
+    <EditText
+        android:id="@+id/password_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="أدخل كلمة السر هنا..."
+        android:textColor="#ffffff"
+        android:textColorHint="#cccccc"
+        android:background="#2a2a2a"
+        android:padding="15dp"
+        android:textSize="18sp"
+        android:inputType="numberPassword"
+        android:maxLines="1"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- زر فتح القفل -->
+    <Button
+        android:id="@+id/unlock_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔓 فتح القفل"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:background="#00ff00"
+        android:padding="15dp"
+        android:textStyle="bold" />
+
+    <!-- تذييل -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="من تطوير سيف حسيني"
+        android:textSize="12sp"
+        android:textColor="#ff0000"
+        android:layout_marginTop="30dp" />
+
+</LinearLayout>
